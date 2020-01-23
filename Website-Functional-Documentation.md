@@ -40,7 +40,7 @@ A location is the property. This can be an entire apartment complex, part of an 
 **Domain for Public Site:** The public facing website for this location. Example: http://acmeapartmentbuilding.com
 **Marketing Image for Website:** This is an uploaded image that represents the location. It is frequently the logo.
 **Images for Community Gallery:** These are uploaded images that showcase the location
-<br>
+
 ## People
 
 ### Overview
@@ -59,12 +59,12 @@ People can move from one type to another. For instance a contact could be qualie
 ***All Contact Fields***
 **Tags:** Tags are ways or organizing different elements of the app. In this case a tag might denote the "prospect quality." Example: 5 Star
 **Location:** The city/are where the person is a prospect. Example: Kansas City, MO
-**Message:** Messages are how Simplifyy and the prospect communicate. A message might encourage a visit or send a lease agreement. Example: Lease [lease] ????
+**Message:** Messages are how Simplifyy and the prospect communicate. A message might encourage a visit or send a lease agreement. Example: [Lease](#lease)
 **Move In Date:** The date the prospect is scheduled to begin leasing the unit. This is created in the Move In form. Example: 4/12/2020
-**Move In:** Clicking on the Move In button prompts the user to enter information pertinent to their move in on the Move In Form. Example: Move In Fields [move-in-fields]
-**Prospect Notes:** Information about the prospect that would be helpful in finding them an apartment. Example: Prospect Note Fields [prospect-note-fields]
+**Move In:** Clicking on the Move In button prompts the user to enter information pertinent to their move in on the Move In Form. Example: [Move In Fields](#move-in-fields)
+**Prospect Notes:** Information about the prospect that would be helpful in finding them an apartment. Example: [Prospect Note Fields](#prospect-note-fields)
 **Leases:** ?????
-**Send Lease: T**his opens a form that will pre-populate a PDF of the lease agreement. Example: Lease Set Up [lease-set-up-fields]
+**Send Lease: T**his opens a form that will pre-populate a PDF of the lease agreement. Example: [Lease Set Up](#lease-set-up-fields)
 <br>
 #### Prospect Note Fields
 
@@ -81,4 +81,6 @@ People can move from one type to another. For instance a contact could be qualie
 
 ??????? I need to understand if the address is where the prospect is moving to or where they live now
 <br>
-#### Lease Set Up Fields\*\*\*\*
+#### Lease Set Up Fields
+
+?????
