@@ -2,9 +2,7 @@
 
 ## Table of Contents
 
-[Account](#account)\<br>
-
-
+[Account](#account)<br/>
 [Location](#location)\<br>
 
 
