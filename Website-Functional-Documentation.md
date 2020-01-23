@@ -4,7 +4,7 @@
 [Location](#location)<br>
 [People](#people)
 <br>
-## Accountunt
+## Account
 
 ### Overview
 
