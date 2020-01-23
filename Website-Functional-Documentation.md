@@ -1,10 +1,10 @@
 # Website Functional Documentation
 
-Account [account]
-Location [location]
-People [people]
+[Account](#account)<br>
+[Location](#location)<br>
+[People](#people)
 <br>
-## Account
+## Accountunt
 
 ### Overview
 
